@@ -30,7 +30,8 @@ jobs:
           grype-version: v0.121.3
 
       - name: Show vulnerability database metadata
-        run: "${{ steps.grype.outputs.cmd }}" db status
+        run: |
+          "${{ steps.grype.outputs.cmd }}" db status
 
       - name: Scan SBOM for known vulnerabilities
         run: |
