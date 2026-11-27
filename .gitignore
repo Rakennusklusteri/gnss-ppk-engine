@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+local-config/
+
+# Sensitive GNSS / survey / reference data
+*.bag
+*.bin
+*.ubx
+*.rtcm
+*.rtcm3
+*.DAT
+*.dat
+*.obs
+*.nav
+*.rnx
+*.crx
+*.pos
+*.e57
+*.las
+*.laz
+*.pcd
+*.ply
+*.geotiff
+*.tif
+*.tiff
+*.geojson
+*trajectory*.csv
+*georeference*.json
+data/
+datasets/
+measurements/
+outputs/
+results/
+reports/
+
+# Exceptions for intentionally reviewed, synthetic future fixtures:
+# explicitly force-add (git add -f) only after privacy/license checks.
