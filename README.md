@@ -1,6 +1,6 @@
 # GNSS PPK Engine
 
-Open-source GNSS post-processing and georeferencing components for **Local Datahub** and the **SmartBuiltNorth** development work.
+Open-source GNSS post-processing and georeferencing components developed in the **SmartBuiltNorth** context. The security and software-transparency work is a **cybersecurity demonstration focused on discovering software dependencies, known vulnerabilities, and dark/unmanaged data flows**. Local Datahub is one possible later deployment environment, not the goal of the cybersecurity demonstration.
 
 > **Status: early-stage research and development.** This repository currently contains the project documentation and supply-chain security scaffolding. A verified PPK processing pipeline has **not** yet been released.
 
@@ -50,6 +50,8 @@ The software is provided **"AS IS" and without warranties**, and liability is li
 This notice is explanatory, not an amendment to the Apache License 2.0.
 
 ## Security and dependency transparency
+
+**Cybersecurity demonstration:** map the software supply chain, identify vulnerable packages, and make otherwise hidden dependencies and data flows visible. SBOM + CVE checks are one control in this demonstration; network egress observation, data-flow inventory and access control are separate controls and are not implemented by an SBOM scanner alone.
 
 The project uses **Syft** to produce CycloneDX SBOMs and **Grype** to check them against vulnerability advisories. A minimal, manually runnable GitHub Actions workflow is provided in [`.github/workflows/sbom-cve.yml`](.github/workflows/sbom-cve.yml). When container images are introduced, image SBOM and image vulnerability checks must be added explicitly; scanning the repository directory alone does not scan future container layers.
 
