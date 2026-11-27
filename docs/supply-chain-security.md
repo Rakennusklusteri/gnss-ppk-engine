@@ -2,7 +2,9 @@
 
 ## Goals
 
-Keep the GNSS/PPK processing path auditable, reproducible and deployable in a segmented Local Datahub network.
+Demonstrate cybersecurity controls for **dark/unmanaged data flows** by documenting the GNSS/PPK software supply chain and known vulnerabilities. Local Datahub is a potential later application, not the focus of the security demonstration.
+
+The SBOM catalogs software components; it does not, by itself, reveal live outbound network connections, destinations, or data transfers. Those require separate network-flow observation and governance.
 
 ## Selected tools
 
